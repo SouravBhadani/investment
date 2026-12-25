@@ -72,3 +72,18 @@ table{color:#405675}th{color:#8594aa}td,th{border-bottom:1px solid #edf1f7}tbody
 .journal-entry{background:#fafbff;border-color:#e5eaf4}.journal-entry p{color:#536a89}.journal-entry button{color:#b77fa1}
 .day-banner{background:linear-gradient(110deg,#edf7ff,#f7f2ff 60%,#fff4f8);border-color:#e0e8f6}.broker-card{background:linear-gradient(145deg,#fff,#f7f9ff);border-color:#e2e9f4}.broker-name{color:#6687c0}.broker-stats{border-color:#edf1f7;color:#8795aa}.broker-stats b{color:#405a80}
 @media(max-width:700px){.hero{padding-top:42px}.panel{border-radius:18px}}
+
+/* Accessibility: stronger text contrast across dashboard and stock detail pages */
+:root{--cyan:#315f9b;--green:#245b96;--red:#93476f;--muted:#64748b}
+body{color:#263653}
+.positive,.broker-stats b.positive,.day-return .positive{color:#245b96!important}
+.negative,.broker-stats b.negative,.day-return .negative{color:#93476f!important}
+.eyebrow{color:#315f9b!important}
+.live-status{color:#315f9b!important;background:#eaf3ff;border-color:#cbdcf3}
+.live-status:before{background:#477fbd;box-shadow:0 0 8px #477fbd}
+.table-link,.text-link,.breadcrumb a,footer a{color:#315f9b!important}
+.count,.tag,.asset-pill{color:#315f9b!important}
+.card-name,.card-meta,.muted,small,.broker-card>small,.broker-stats{color:#64748b}
+.stock-price .positive{color:#245b96!important}
+.stock-price .negative{color:#93476f!important}
+.check-row,.field-label,.hint{color:#52657f}
