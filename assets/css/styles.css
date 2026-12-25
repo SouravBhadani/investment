@@ -126,3 +126,14 @@ body{color:#263653}
 .stock-container .empty{color:#586b86!important;border-color:#cbd8ea!important}
 .stock-container footer{color:#64748b!important}
 .stock-container footer a{color:#315f9b!important}
+
+/* Latest available price hierarchy */
+.card-price-block{display:grid;gap:4px;padding:13px 14px;margin:12px 0 10px;border:1px solid #dce8f7;border-radius:14px;background:linear-gradient(110deg,#edf6ff,#f7f1ff 65%,#fff4f8)}
+.price-label{font-size:9px!important;letter-spacing:1.1px;font-weight:800;color:#526d91!important}
+.latest-price{font-size:23px;font-weight:800;letter-spacing:-.5px;color:#263d60}
+.price-change{font-size:11px;font-weight:700;color:#667d9b}
+.stock-price{display:grid;gap:5px;min-width:200px;padding:18px 20px;border:1px solid #dce8f7;border-radius:17px;background:linear-gradient(120deg,#edf6ff,#f7f1ff 65%,#fff4f8)}
+.stock-price strong{font-size:32px;line-height:1.15;color:#263d60!important;letter-spacing:-.8px}
+.stock-price .quote-updated{font-size:10px;color:#64748b!important}
+.stock-container .stock-price .price-label{color:#526d91!important}
+@media(max-width:600px){.stock-price{min-width:0;width:100%}.stock-price strong{font-size:28px}.latest-price{font-size:21px}}
