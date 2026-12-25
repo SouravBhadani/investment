@@ -87,3 +87,42 @@ body{color:#263653}
 .stock-price .positive{color:#245b96!important}
 .stock-price .negative{color:#93476f!important}
 .check-row,.field-label,.hint{color:#52657f}
+
+/* Stock detail page: explicit high-contrast pastel styling */
+.stock-container{color:#263653}
+.stock-container .breadcrumb{color:#65758f}
+.stock-container .stock-hero{color:#263653}
+.stock-container .stock-hero h1{color:#263653!important}
+.stock-container .stock-hero p{color:#586b86!important}
+.stock-container .stock-price strong{color:#263653!important}
+.stock-container .stock-price>span{display:block;font-weight:750;color:#245b96}
+.stock-container .stock-price>span.negative{color:#93476f!important}
+.stock-container .metric{background:linear-gradient(145deg,#fff,#f5f8ff);border:1px solid #dfe7f3}
+.stock-container .metric small{color:#596b85!important;font-weight:650}
+.stock-container .metric strong{color:#263d60!important}
+.stock-container .metric strong.positive{color:#245b96!important}
+.stock-container .metric strong.negative{color:#93476f!important}
+.stock-container .panel{background:#fff;border:1px solid #dfe7f3;color:#263653}
+.stock-container .panel h2{color:#263d60!important}
+.stock-container .panel p,.stock-container .muted{color:#596b85!important}
+.stock-container .eyebrow{color:#315f9b!important}
+.stock-container table{color:#344965}
+.stock-container th{color:#526783!important;font-weight:750}
+.stock-container td{color:#344965!important}
+.stock-container td small{color:#64748b!important}
+.stock-container .field-label{color:#435873!important;font-weight:650}
+.stock-container input,.stock-container select,.stock-container textarea{background:#f8faff!important;color:#263d60!important;border:1px solid #cbd8ea!important}
+.stock-container input::placeholder,.stock-container textarea::placeholder{color:#71829a!important;opacity:1}
+.stock-container input:focus,.stock-container select:focus,.stock-container textarea:focus{border-color:#719ed8!important;box-shadow:0 0 0 3px #a9c9f533!important}
+.stock-container .check-row{color:#405673!important}
+.stock-container .check-row input{accent-color:#648fd0}
+.stock-container .hint{color:#61738d!important}
+.stock-container .journal-entry{background:#f7f9ff!important;border:1px solid #dfe7f3!important}
+.stock-container .journal-entry h4{color:#2c4263!important}
+.stock-container .journal-entry p{color:#405673!important}
+.stock-container .journal-entry small{color:#65758f!important}
+.stock-container .journal-entry button{color:#93476f!important}
+.stock-container .tag{background:#edf4ff!important;color:#315f9b!important;border-color:#cbdcf3!important}
+.stock-container .empty{color:#586b86!important;border-color:#cbd8ea!important}
+.stock-container footer{color:#64748b!important}
+.stock-container footer a{color:#315f9b!important}
