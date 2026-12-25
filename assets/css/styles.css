@@ -183,3 +183,19 @@ body{color:#263653}
 .finding-link:hover{background:#deedff}
 .finding-pending{color:#596d88;font-size:13px;line-height:1.7}
 @media(max-width:600px){.finding-topline{align-items:flex-start}.finding-range{text-align:left}.finding-foot{align-items:flex-start;flex-direction:column}}
+
+/* Expanded capital-allocation review */
+.finding-decision{font-size:13px;font-weight:800;color:#344d70}
+.finding-sector{margin:0 0 12px;color:#7b8da5;font-size:12px;font-weight:700}
+.finding-snapshot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.finding-snapshot>div{display:grid;gap:5px;padding:12px 14px;border:1px solid #e4ebf4;border-radius:13px;background:#fff}
+.finding-snapshot small{font-size:9px;letter-spacing:.8px;font-weight:850;color:#8292a8}
+.finding-snapshot b{font-size:17px;color:#344d70}
+.finding-subhead{margin:18px 0 8px;color:#344d70;font-size:14px}
+.finding-facts{display:grid;gap:7px;margin:0 0 15px;padding-left:19px;color:#4a607d;font-size:13px;line-height:1.6}
+.finding-action{padding:14px 16px;border:1px solid #dce8f7;border-radius:13px;background:#f1f7ff}
+.finding-action small{font-size:9px;letter-spacing:.9px;font-weight:850;color:#55749a}
+.finding-action p{margin:6px 0 8px;color:#425b7a;line-height:1.6;font-size:13px}
+.finding-action b{display:block;color:#315f91;font-size:13px;line-height:1.6}
+.finding-risk{margin-top:12px}
+@media(max-width:600px){.finding-snapshot{grid-template-columns:1fr}.finding-snapshot>div{grid-template-columns:1fr auto;align-items:center}.finding-snapshot b{text-align:right}}
