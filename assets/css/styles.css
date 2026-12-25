@@ -213,3 +213,7 @@ body{color:#263653}
 .deep-source a{color:#356b9e;font-size:12px;font-weight:750;text-decoration:none}
 .deep-source a:hover{text-decoration:underline}
 @media(max-width:700px){.deep-two{grid-template-columns:1fr}.deep-section{padding:14px}}
+
+
+/* Sector analytics */
+.sector-panel{margin:22px 0}.sector-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px;margin:4px 0 20px}.sector-card{padding:16px 17px;border:1px solid #e1e9f5;border-radius:17px;background:linear-gradient(145deg,#fff,#f8faff);min-width:0}.sector-card-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.sector-card-head b{color:#344d70;font-size:13px}.sector-card-head span,.sector-card>small{color:#8292a8;font-size:10px}.sector-card>strong{display:block;color:#2d4569;font-size:23px;letter-spacing:-.5px}.sector-stats{display:grid;gap:7px;margin:13px 0;color:#7789a2;font-size:11px}.sector-stats span{display:flex;justify-content:space-between;gap:8px}.sector-stats b{color:#405a80;text-align:right}.sector-weight{height:5px;border-radius:10px;background:#edf1f8;overflow:hidden}.sector-weight i{display:block;height:100%;border-radius:10px;background:linear-gradient(90deg,#8ab9ed,#b7a6e8)}.toolbar #sectorFilter{min-width:170px}@media(max-width:700px){.sector-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sector-card{padding:13px}}@media(max-width:480px){.sector-grid{grid-template-columns:1fr}}
