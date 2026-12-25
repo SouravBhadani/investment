@@ -137,3 +137,11 @@ body{color:#263653}
 .stock-price .quote-updated{font-size:10px;color:#64748b!important}
 .stock-container .stock-price .price-label{color:#526d91!important}
 @media(max-width:600px){.stock-price{min-width:0;width:100%}.stock-price strong{font-size:28px}.latest-price{font-size:21px}}
+
+/* Purchase-lot return readability */
+#lots td{vertical-align:middle;white-space:nowrap}
+#lots .lot-price{color:#315f9b;font-weight:800}
+#lots td.positive{color:#246b9a!important;background:#edf6ff}
+#lots td.negative{color:#a34d78!important;background:#fff0f6}
+#lots .lot-return{display:block;margin-top:2px;font-size:10px;font-weight:800;color:inherit!important}
+@media(max-width:700px){.stock-container #lots{min-width:760px}}
