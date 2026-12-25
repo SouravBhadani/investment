@@ -145,3 +145,24 @@ body{color:#263653}
 #lots td.negative{color:#a34d78!important;background:#fff0f6}
 #lots .lot-return{display:block;margin-top:2px;font-size:10px;font-weight:800;color:inherit!important}
 @media(max-width:700px){.stock-container #lots{min-width:760px}}
+
+/* Purchase lots redesigned as spacious investment cards */
+.lot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:14px;margin-top:6px}
+.lot-card{min-width:0;padding:19px 20px;border:1px solid #e0e9f5;border-radius:18px;background:linear-gradient(145deg,#fff 0%,#f8faff 100%);box-shadow:0 6px 20px #60769a0a}
+.lot-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding-bottom:15px;border-bottom:1px solid #eaf0f7}
+.lot-index{display:block;margin-bottom:5px;font-size:9px;font-weight:850;letter-spacing:1.2px;color:#8a9ab2}
+.lot-broker{display:block;font-size:15px;color:#344d70}
+.lot-return-badge{display:grid;justify-items:end;gap:3px;padding:8px 11px;border-radius:12px;min-width:102px}
+.lot-return-badge.positive{background:#eaf4ff;color:#326fa7!important}
+.lot-return-badge.negative{background:#fff0f6;color:#a34d78!important}
+.lot-return-badge b{font-size:17px;line-height:1.1}
+.lot-return-badge small{font-size:10px;font-weight:750;color:inherit!important}
+.lot-card-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 18px;padding-top:16px}
+.lot-card-metrics>div{display:grid;gap:5px;min-width:0}
+.lot-card-metrics small{font-size:9px;font-weight:800;letter-spacing:.8px;color:#8796ab}
+.lot-card-metrics b{font-size:14px;color:#344b6c;overflow-wrap:anywhere}
+.lot-card-metrics .lot-price{color:#416fa8}
+.lot-card-metrics .lot-current-value{grid-column:1/-1;padding:12px 13px;border-radius:12px;background:linear-gradient(100deg,#edf6ff,#f8f3ff)}
+.lot-card-metrics .lot-current-value b{font-size:19px;color:#2e527f}
+@media(min-width:1050px){.lot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.lot-grid{grid-template-columns:1fr}.lot-card{padding:16px}.lot-card-metrics{gap:13px}}
