@@ -1,0 +1,1027 @@
+{
+  "asOf": "2026-12-25",
+  "source": "Stocks Investment - Share Holdings.csv",
+  "totals": {
+    "invested": 3751865,
+    "currentValue": 5428506,
+    "pnl": 1676641,
+    "returnPct": 44.69
+  },
+  "holdings": [
+    {
+      "symbol": "MOTILALOFS",
+      "qty": 390,
+      "invested": 144262,
+      "currentValue": 502866,
+      "ltp": 1289.4,
+      "avgCost": 369.9,
+      "pnl": 358605,
+      "returnPct": 248.6,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 240,
+          "buyPrice": 197.46,
+          "invested": 47390,
+          "currentValue": 309456,
+          "broker": "Zerodha"
+        },
+        {
+          "qty": 150,
+          "buyPrice": 645.81,
+          "invested": 96872,
+          "currentValue": 193410,
+          "broker": "Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "BANKINDIA",
+      "qty": 400,
+      "invested": 42980,
+      "currentValue": 64880,
+      "ltp": 162.2,
+      "avgCost": 107.45,
+      "pnl": 21900,
+      "returnPct": 50.95,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 400,
+          "buyPrice": 107.45,
+          "invested": 42980,
+          "currentValue": 64880,
+          "broker": "Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "ANGELONE",
+      "qty": 500,
+      "invested": 118850,
+      "currentValue": 187825,
+      "ltp": 375.65,
+      "avgCost": 237.7,
+      "pnl": 68975,
+      "returnPct": 58.04,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 500,
+          "buyPrice": 237.7,
+          "invested": 118850,
+          "currentValue": 187825,
+          "broker": "Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "PNB",
+      "qty": 2000,
+      "invested": 89660,
+      "currentValue": 284980,
+      "ltp": 142.49,
+      "avgCost": 44.83,
+      "pnl": 195320,
+      "returnPct": 217.85,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 2000,
+          "buyPrice": 44.83,
+          "invested": 89660,
+          "currentValue": 284980,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "UNIONBANK",
+      "qty": 800,
+      "invested": 91756,
+      "currentValue": 157152,
+      "ltp": 196.44,
+      "avgCost": 114.7,
+      "pnl": 65396,
+      "returnPct": 71.27,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 400,
+          "buyPrice": 99.85,
+          "invested": 39940,
+          "currentValue": 78576,
+          "broker": "Groww"
+        },
+        {
+          "qty": 400,
+          "buyPrice": 129.54,
+          "invested": 51816,
+          "currentValue": 78576,
+          "broker": "Komal-Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "SONACOMS",
+      "qty": 150,
+      "invested": 94143,
+      "currentValue": 146093,
+      "ltp": 973.95,
+      "avgCost": 627.62,
+      "pnl": 51950,
+      "returnPct": 55.18,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 150,
+          "buyPrice": 627.62,
+          "invested": 94143,
+          "currentValue": 146093,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "SJS",
+      "qty": 100,
+      "invested": 63539,
+      "currentValue": 216860,
+      "ltp": 2168.6,
+      "avgCost": 635.39,
+      "pnl": 153321,
+      "returnPct": 241.3,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 100,
+          "buyPrice": 635.39,
+          "invested": 63539,
+          "currentValue": 216860,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "qty": 70,
+      "invested": 92619,
+      "currentValue": 75845,
+      "ltp": 1083.5,
+      "avgCost": 1323.13,
+      "pnl": -16774,
+      "returnPct": -18.11,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 70,
+          "buyPrice": 1323.13,
+          "invested": 92619,
+          "currentValue": 75845,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "qty": 150,
+      "invested": 100041,
+      "currentValue": 161250,
+      "ltp": 1075,
+      "avgCost": 666.94,
+      "pnl": 61209,
+      "returnPct": 61.18,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 150,
+          "buyPrice": 666.94,
+          "invested": 100041,
+          "currentValue": 161250,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "GLAND",
+      "qty": 70,
+      "invested": 99643,
+      "currentValue": 235270,
+      "ltp": 3361,
+      "avgCost": 1423.47,
+      "pnl": 135627,
+      "returnPct": 136.11,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 70,
+          "buyPrice": 1423.47,
+          "invested": 99643,
+          "currentValue": 235270,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "TECHM",
+      "qty": 160,
+      "invested": 99632,
+      "currentValue": 142512,
+      "ltp": 890.7,
+      "avgCost": 622.7,
+      "pnl": 42880,
+      "returnPct": 43.04,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 160,
+          "buyPrice": 622.7,
+          "invested": 99632,
+          "currentValue": 142512,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "MTARTECH",
+      "qty": 40,
+      "invested": 83605,
+      "currentValue": 295600,
+      "ltp": 7390,
+      "avgCost": 2090.13,
+      "pnl": 211995,
+      "returnPct": 253.57,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 40,
+          "buyPrice": 2090.13,
+          "invested": 83605,
+          "currentValue": 295600,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "ABSLAMC",
+      "qty": 200,
+      "invested": 86276,
+      "currentValue": 174540,
+      "ltp": 872.7,
+      "avgCost": 431.38,
+      "pnl": 88264,
+      "returnPct": 102.3,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 200,
+          "buyPrice": 431.38,
+          "invested": 86276,
+          "currentValue": 174540,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "ITBEES",
+      "qty": 1500,
+      "invested": 53085,
+      "currentValue": 52800,
+      "ltp": 35.2,
+      "avgCost": 35.39,
+      "pnl": -285,
+      "returnPct": -0.54,
+      "assetType": "ETF",
+      "lots": [
+        {
+          "qty": 1500,
+          "buyPrice": 35.39,
+          "invested": 53085,
+          "currentValue": 52800,
+          "broker": "Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "qty": 1000,
+      "invested": 60970,
+      "currentValue": 80130,
+      "ltp": 80.13,
+      "avgCost": 60.97,
+      "pnl": 19160,
+      "returnPct": 31.43,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 1000,
+          "buyPrice": 60.97,
+          "invested": 60970,
+          "currentValue": 80130,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "VAIBHAVGBL",
+      "qty": 240,
+      "invested": 73805,
+      "currentValue": 36598,
+      "ltp": 152.49,
+      "avgCost": 307.52,
+      "pnl": -37207,
+      "returnPct": -50.41,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 240,
+          "buyPrice": 307.52,
+          "invested": 73805,
+          "currentValue": 36598,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "INTELLECT",
+      "qty": 100,
+      "invested": 91000,
+      "currentValue": 48000,
+      "ltp": 480,
+      "avgCost": 910,
+      "pnl": -43000,
+      "returnPct": -47.25,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 100,
+          "buyPrice": 910,
+          "invested": 91000,
+          "currentValue": 48000,
+          "broker": "Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "CDSL",
+      "qty": 110,
+      "invested": 135237,
+      "currentValue": 150480,
+      "ltp": 1368,
+      "avgCost": 1229.43,
+      "pnl": 15244,
+      "returnPct": 11.27,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 70,
+          "buyPrice": 1121.95,
+          "invested": 78537,
+          "currentValue": 95760,
+          "broker": "Komal-Groww"
+        },
+        {
+          "qty": 40,
+          "buyPrice": 1417.5,
+          "invested": 56700,
+          "currentValue": 54720,
+          "broker": "Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "AARTIDRUGS",
+      "qty": 200,
+      "invested": 76081,
+      "currentValue": 108000,
+      "ltp": 540,
+      "avgCost": 380.4,
+      "pnl": 31919,
+      "returnPct": 41.96,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 100,
+          "buyPrice": 316.55,
+          "invested": 31655,
+          "currentValue": 54000,
+          "broker": "Komal-Groww"
+        },
+        {
+          "qty": 100,
+          "buyPrice": 444.26,
+          "invested": 44426,
+          "currentValue": 54000,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "IREDA",
+      "qty": 500,
+      "invested": 87860,
+      "currentValue": 57700,
+      "ltp": 115.4,
+      "avgCost": 175.72,
+      "pnl": -30160,
+      "returnPct": -34.33,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 500,
+          "buyPrice": 175.72,
+          "invested": 87860,
+          "currentValue": 57700,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "SAMMAANCAP",
+      "qty": 904,
+      "invested": 123025,
+      "currentValue": 106672,
+      "ltp": 118,
+      "avgCost": 136.09,
+      "pnl": -16353,
+      "returnPct": -13.29,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 504,
+          "buyPrice": 101.39,
+          "invested": 51101,
+          "currentValue": 59472,
+          "broker": "Komal-Groww"
+        },
+        {
+          "qty": 400,
+          "buyPrice": 179.81,
+          "invested": 71924,
+          "currentValue": 47200,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "HAL",
+      "qty": 35,
+      "invested": 64294,
+      "currentValue": 198730,
+      "ltp": 5678,
+      "avgCost": 1836.97,
+      "pnl": 134436,
+      "returnPct": 209.1,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 35,
+          "buyPrice": 1836.97,
+          "invested": 64294,
+          "currentValue": 198730,
+          "broker": "Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "qty": 30,
+      "invested": 47100,
+      "currentValue": 54711,
+      "ltp": 1823.7,
+      "avgCost": 1570,
+      "pnl": 7611,
+      "returnPct": 16.16,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 30,
+          "buyPrice": 1570,
+          "invested": 47100,
+          "currentValue": 54711,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "PRICOLLTD",
+      "qty": 180,
+      "invested": 72374,
+      "currentValue": 108342,
+      "ltp": 601.9,
+      "avgCost": 402.08,
+      "pnl": 35968,
+      "returnPct": 49.7,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 180,
+          "buyPrice": 402.08,
+          "invested": 72374,
+          "currentValue": 108342,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "KPITTECH",
+      "qty": 50,
+      "invested": 55000,
+      "currentValue": 27400,
+      "ltp": 548,
+      "avgCost": 1100,
+      "pnl": -27600,
+      "returnPct": -50.18,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 50,
+          "buyPrice": 1100,
+          "currentValue": 27400,
+          "invested": 55000,
+          "broker": "Komal-Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "qty": 200,
+      "invested": 52200,
+      "currentValue": 30560,
+      "ltp": 152.8,
+      "avgCost": 261,
+      "pnl": -21640,
+      "returnPct": -41.46,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 200,
+          "buyPrice": 261,
+          "currentValue": 30560,
+          "invested": 52200,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "JIOFIN",
+      "qty": 350,
+      "invested": 78414,
+      "currentValue": 71085,
+      "ltp": 203.1,
+      "avgCost": 224.04,
+      "pnl": -7329,
+      "returnPct": -9.35,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 350,
+          "buyPrice": 224.04,
+          "invested": 78414,
+          "currentValue": 71085,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "qty": 20,
+      "invested": 47399,
+      "currentValue": 49400,
+      "ltp": 2470,
+      "avgCost": 2369.95,
+      "pnl": 2001,
+      "returnPct": 4.22,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 20,
+          "buyPrice": 2369.95,
+          "invested": 47399,
+          "currentValue": 49400,
+          "broker": "Komal-Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "RELAXO",
+      "qty": 70,
+      "invested": 65961,
+      "currentValue": 17707,
+      "ltp": 252.95,
+      "avgCost": 942.3,
+      "pnl": -48255,
+      "returnPct": -73.16,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 70,
+          "buyPrice": 942.3,
+          "invested": 65961,
+          "currentValue": 17707,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "POLYCAB",
+      "qty": 10,
+      "invested": 39996,
+      "currentValue": 70850,
+      "ltp": 7085,
+      "avgCost": 3999.6,
+      "pnl": 30854,
+      "returnPct": 77.14,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 10,
+          "buyPrice": 3999.6,
+          "currentValue": 70850,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "EQUITASBNK",
+      "qty": 500,
+      "invested": 49825,
+      "currentValue": 24925,
+      "ltp": 49.85,
+      "avgCost": 99.65,
+      "pnl": -24900,
+      "returnPct": -49.97,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 500,
+          "buyPrice": 99.65,
+          "currentValue": 24925,
+          "invested": 49825,
+          "broker": "Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "qty": 1000,
+      "invested": 65410,
+      "currentValue": 191000,
+      "ltp": 191,
+      "avgCost": 65.41,
+      "pnl": 145590,
+      "returnPct": 222.57,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 500,
+          "buyPrice": 33.62,
+          "currentValue": 95500,
+          "invested": 16810,
+          "broker": "Zerodha"
+        },
+        {
+          "qty": 500,
+          "buyPrice": 97.2,
+          "currentValue": 95500,
+          "invested": 48600,
+          "broker": "Komal-Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "MANYAVAR",
+      "qty": 70,
+      "invested": 77492,
+      "currentValue": 33390,
+      "ltp": 477,
+      "avgCost": 1107.03,
+      "pnl": -44102,
+      "returnPct": -56.91,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 70,
+          "buyPrice": 1107.03,
+          "currentValue": 33390,
+          "invested": 77492,
+          "broker": "Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "BSLNIFTY",
+      "qty": 1190,
+      "invested": 33772,
+      "currentValue": 35391,
+      "ltp": 29.74,
+      "avgCost": 28.38,
+      "pnl": 1618,
+      "returnPct": 4.79,
+      "assetType": "ETF",
+      "lots": [
+        {
+          "qty": 1190,
+          "buyPrice": 28.38,
+          "currentValue": 35391,
+          "invested": 33772,
+          "broker": "Komal-Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "INDIGOPNTS",
+      "qty": 70,
+      "invested": 85381,
+      "currentValue": 75040,
+      "ltp": 1072,
+      "avgCost": 1219.73,
+      "pnl": -10341,
+      "returnPct": -12.11,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 70,
+          "buyPrice": 1219.73,
+          "currentValue": 75040,
+          "invested": 85381,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "qty": 30,
+      "invested": 82890,
+      "currentValue": 63750,
+      "ltp": 2125,
+      "avgCost": 2763,
+      "pnl": -19140,
+      "returnPct": -23.09,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 30,
+          "buyPrice": 2763,
+          "currentValue": 63750,
+          "invested": 82890,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "NSLNISP",
+      "qty": 300,
+      "invested": 24465,
+      "currentValue": 10440,
+      "ltp": 34.8,
+      "avgCost": 81.55,
+      "pnl": -14025,
+      "returnPct": -57.33,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 300,
+          "buyPrice": 81.55,
+          "currentValue": 10440,
+          "invested": 24465,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "AWL",
+      "qty": 200,
+      "invested": 78742,
+      "currentValue": 30600,
+      "ltp": 153,
+      "avgCost": 393.71,
+      "pnl": -48142,
+      "returnPct": -61.14,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 200,
+          "buyPrice": 393.71,
+          "currentValue": 30600,
+          "invested": 78742,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "qty": 35,
+      "invested": 78992,
+      "currentValue": 86622,
+      "ltp": 2474.9,
+      "avgCost": 2256.9,
+      "pnl": 7630,
+      "returnPct": 9.66,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 35,
+          "buyPrice": 2256.9,
+          "currentValue": 86622,
+          "invested": 78992,
+          "broker": "Komal-Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "APTUS",
+      "qty": 200,
+      "invested": 73716,
+      "currentValue": 33180,
+      "ltp": 165.9,
+      "avgCost": 368.58,
+      "pnl": -40536,
+      "returnPct": -54.99,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 200,
+          "buyPrice": 368.58,
+          "currentValue": 33180,
+          "invested": 73716,
+          "broker": "Groww"
+        }
+      ]
+    },
+    {
+      "symbol": "RHIM",
+      "qty": 100,
+      "invested": 70557,
+      "currentValue": 34350,
+      "ltp": 343.5,
+      "avgCost": 705.57,
+      "pnl": -36207,
+      "returnPct": -51.32,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 100,
+          "buyPrice": 705.57,
+          "currentValue": 34350,
+          "invested": 70557,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "qty": 310,
+      "invested": 242929,
+      "currentValue": 266538,
+      "ltp": 859.8,
+      "avgCost": 783.64,
+      "pnl": 23609,
+      "returnPct": 9.72,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 50,
+          "buyPrice": 781,
+          "currentValue": 42990,
+          "invested": 39050,
+          "broker": "Groww"
+        },
+        {
+          "qty": 80,
+          "buyPrice": 777.6,
+          "currentValue": 68784,
+          "invested": 62208,
+          "broker": "Groww"
+        },
+        {
+          "qty": 180,
+          "buyPrice": 787.06,
+          "currentValue": 154764,
+          "invested": 141671,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "qty": 345,
+      "invested": 121671,
+      "currentValue": 175950,
+      "ltp": 510,
+      "avgCost": 352.67,
+      "pnl": 54279,
+      "returnPct": 44.61,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 345,
+          "buyPrice": 352.67,
+          "currentValue": 175950,
+          "invested": 121671,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "SGBJAN29IX",
+      "qty": 5,
+      "invested": 24750,
+      "currentValue": 75490,
+      "ltp": 15098,
+      "avgCost": 4950,
+      "pnl": 50740,
+      "returnPct": 205.01,
+      "assetType": "SGB",
+      "lots": [
+        {
+          "qty": 5,
+          "buyPrice": 4950,
+          "currentValue": 75490,
+          "invested": 24750,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "SGBAUG28V",
+      "qty": 12,
+      "invested": 62600,
+      "currentValue": 180518,
+      "ltp": 15043.2,
+      "avgCost": 5216.67,
+      "pnl": 117918,
+      "returnPct": 188.37,
+      "assetType": "SGB",
+      "lots": [
+        {
+          "qty": 12,
+          "buyPrice": 5216.67,
+          "currentValue": 180518,
+          "invested": 62600,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "IEX",
+      "qty": 400,
+      "invested": 52068,
+      "currentValue": 42800,
+      "ltp": 107,
+      "avgCost": 130.17,
+      "pnl": -9268,
+      "returnPct": -17.8,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 400,
+          "buyPrice": 130.17,
+          "currentValue": 42800,
+          "invested": 52068,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "qty": 400,
+      "invested": 53720,
+      "currentValue": 63364,
+      "ltp": 158.41,
+      "avgCost": 134.3,
+      "pnl": 9644,
+      "returnPct": 17.95,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 400,
+          "buyPrice": 134.3,
+          "currentValue": 63364,
+          "invested": 53720,
+          "broker": "Zerodha"
+        }
+      ]
+    },
+    {
+      "symbol": "BHEL",
+      "qty": 200,
+      "invested": 42078,
+      "currentValue": 90320,
+      "ltp": 451.6,
+      "avgCost": 210.39,
+      "pnl": 48242,
+      "returnPct": 114.65,
+      "assetType": "Equity",
+      "lots": [
+        {
+          "qty": 200,
+          "buyPrice": 210.39,
+          "currentValue": 90320,
+          "invested": 42078,
+          "broker": "Groww"
+        }
+      ]
+    }
+  ]
+}
