@@ -166,3 +166,20 @@ body{color:#263653}
 .lot-card-metrics .lot-current-value b{font-size:19px;color:#2e527f}
 @media(min-width:1050px){.lot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.lot-grid{grid-template-columns:1fr}.lot-card{padding:16px}.lot-card-metrics{gap:13px}}
+
+/* Stock-specific research findings and Screener reference */
+.stock-findings-panel{margin:22px 0;background:linear-gradient(145deg,#fff 0%,#f7faff 100%);border:1px solid #dfe8f5}
+.stock-findings-panel .panel-head{align-items:center;gap:12px}
+.finding-topline{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin:5px 0 14px}
+.finding-status{display:inline-flex;padding:8px 12px;border-radius:999px;background:#eaf3ff;color:#315f91;font-size:12px;font-weight:800}
+.finding-range{display:grid;gap:3px;text-align:right;padding:9px 13px;border:1px solid #e1e9f5;border-radius:12px;background:#fff}
+.finding-range small,.finding-risk small{font-size:9px;letter-spacing:.8px;font-weight:850;color:#7a8ba4}
+.finding-range b{font-size:17px;color:#314d73}
+.finding-summary{max-width:980px;margin:0 0 14px;color:#405673;line-height:1.75;font-size:14px}
+.finding-risk{padding:13px 15px;border-radius:13px;background:#fff4f8;border:1px solid #f1dfe9}
+.finding-risk p{margin:5px 0 0;color:#75536a;font-size:13px;line-height:1.65}
+.finding-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:15px;color:#7d8da4;font-size:11px}
+.finding-link{display:inline-flex;align-items:center;gap:5px;padding:9px 13px;border-radius:11px;background:#eaf3ff;border:1px solid #d4e4f7;color:#315f91!important;font-size:12px;font-weight:800;text-decoration:none}
+.finding-link:hover{background:#deedff}
+.finding-pending{color:#596d88;font-size:13px;line-height:1.7}
+@media(max-width:600px){.finding-topline{align-items:flex-start}.finding-range{text-align:left}.finding-foot{align-items:flex-start;flex-direction:column}}
