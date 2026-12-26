@@ -232,3 +232,30 @@ body{color:#263653}
 
 /* Live market snapshot on stock detail pages */
 .market-snapshot-panel{margin:18px 0 22px}.market-snapshot-grid{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:11px}.market-snapshot-grid .metric{min-width:0;padding:14px;border-radius:14px;box-shadow:none;background:linear-gradient(145deg,#fff,#f7f9ff)}.market-snapshot-grid .metric small{font-size:10px}.market-snapshot-grid .metric strong{font-size:17px;overflow-wrap:anywhere}@media(max-width:600px){.market-snapshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Stock decision centre additions */
+.stock-section-nav{position:sticky;top:64px;z-index:5;display:flex;gap:7px;overflow-x:auto;padding:10px;margin:12px 0 18px;border:1px solid #e1e9f5;border-radius:15px;background:#ffffffed;box-shadow:0 6px 20px #60769a10;scrollbar-width:thin}
+.stock-section-nav a{flex:0 0 auto;padding:9px 12px;border-radius:10px;background:#f1f5ff;color:#41628e!important;text-decoration:none;font-size:11px;font-weight:800}
+.stock-section-nav a:hover{background:#e4efff}
+.stock-chart-panel,.stock-decision-panel,.stock-ownership-panel,.stock-risk-panel{margin:18px 0 22px}
+.stock-chart-frame{height:480px;overflow:hidden;border:1px solid #e1e9f5;border-radius:15px;background:#f8faff}
+.stock-chart-frame iframe{display:block;width:100%;height:100%;border:0}
+.stock-anchor{display:block;position:relative;top:-90px;visibility:hidden}
+.decision-grid,.calculator-grid,.transaction-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.decision-wide{grid-column:1/-1}
+.decision-grid input,.decision-grid select,.decision-grid textarea,.calculator-grid input,.transaction-grid input,.transaction-grid select{width:100%}
+.decision-summary,.calculator-result{padding:15px;border:1px solid #dce7f5;border-radius:13px;background:linear-gradient(110deg,#eff7ff,#f8f3ff);color:#405a80;font-size:13px;line-height:1.65}
+.decision-summary{margin:14px 0}
+.calculator-result{align-self:end;min-height:72px}
+.tool-divider{height:1px;background:#e7edf6;margin:20px 0}
+.subsection-title{font-size:15px;color:#344d70;margin:0 0 12px}
+.ledger-totals{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0}
+.ledger-total{padding:10px 13px;border:1px solid #e1e9f5;border-radius:12px;background:#f8faff;color:#60738e;font-size:11px}
+.ledger-total b{display:block;color:#344d70;font-size:15px;margin-top:4px}
+.stock-source-links{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}
+.stock-source-links a{padding:10px 13px;border:1px solid #dce6f3;border-radius:11px;background:#f4f8ff;color:#315f91!important;text-decoration:none;font-size:12px;font-weight:750}
+.stock-source-links a:hover{background:#eaf3ff}
+.ledger-entry{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding:12px 14px;margin:8px 0;border:1px solid #e2eaf5;border-radius:12px;background:#fafbff}
+.ledger-entry small{display:block;color:#71829a;margin-top:4px}
+.ledger-entry button{border:0;background:transparent;color:#a34d78;font-weight:750;cursor:pointer}
+@media(max-width:650px){.stock-chart-frame{height:360px}.decision-grid,.calculator-grid,.transaction-grid{grid-template-columns:1fr}.decision-wide{grid-column:auto}.stock-section-nav{top:56px}.ledger-entry{flex-direction:column}}
