@@ -12,8 +12,16 @@ Static HTML/CSS/vanilla JavaScript portfolio dashboard for GitHub Pages.
 - Browser localStorage notes with JSON export/import.
 
 ## Deploy
-Open **Settings → Pages**, select **Deploy from a branch**, branch `main`, folder `/(root)`, and save.
-Expected URL: https://souravbhadani.github.io/investment/
+
+The production dashboard is intended to run on Cloudflare Workers Static Assets with HTTP Basic
+Authentication. See [Cloudflare setup and migration](docs/CLOUDFLARE-SETUP.md).
+
+GitHub Actions deploys the Worker on pushes to `main` after these repository Actions secrets
+are configured: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Worker runtime secrets
+`BASIC_AUTH_USERNAME` and `BASIC_AUTH_PASSWORD` must be configured separately in Cloudflare.
+
+Do not re-enable public GitHub Pages hosting for this repository after migration: the portfolio
+data is intended to be served only through the authenticated Worker.
 
 ## Notes
 Notes are stored in the current browser only; they are not automatically synced or committed to GitHub. Export a JSON backup from the dashboard regularly. Do not store account identifiers, PAN, demat credentials, or other sensitive information.
