@@ -47,11 +47,11 @@ Before cutover, record the current DNS record and GitHub Pages custom-domain con
 Then:
 
 1. Confirm the Worker and credentials are working on its `workers.dev` URL.
-2. In GitHub repository Settings → Pages, remove the custom domain and disable the Pages
-   deployment. Do not leave the GitHub Pages origin serving the portfolio.
-3. In Cloudflare DNS, remove the existing `CNAME` pointing to
+2. In Cloudflare DNS, record and then remove the existing `CNAME` pointing to
    `SouravBhadani.github.io` (or any GitHub Pages A/AAAA records for this hostname).
-4. Add `investment.skyr.space` as a Custom Domain for Worker
+3. In GitHub repository Settings → Pages, remove the custom domain and disable the Pages
+   deployment. Do not leave the GitHub Pages origin serving the portfolio.
+4. Immediately add `investment.skyr.space` as a Custom Domain for Worker
    `skyr-investment-dashboard`. Cloudflare provisions DNS and TLS for the Worker.
 5. Verify the custom domain returns 401 without credentials and the dashboard with valid
    credentials. Also verify the old `github.io` URL and any old Pages hostname no longer
