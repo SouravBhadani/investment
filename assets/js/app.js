@@ -12,10 +12,29 @@ function renderSectorSummary(){
  if(table){const sorted=[...rows].sort((a,b)=>{const av=sectorSort.key==="name"?a.name:sectorSort.key==="holdings"?a.holdings.length:a[sectorSort.key],bv=sectorSort.key==="name"?b.name:sectorSort.key==="holdings"?b.holdings.length:b[sectorSort.key];return (typeof av==="string"?av.localeCompare(bv):av-bv)*(sectorSort.dir==="asc"?1:-1)});table.innerHTML=sorted.map(x=>'<tr class="sector-row" data-sector="'+esc(x.name)+'" tabindex="0" role="link" aria-label="View holdings in '+esc(x.name)+'"><td><b>'+esc(x.name)+'</b></td><td>'+x.holdings.length+'</td><td>'+fmt(x.invested)+'</td><td>'+fmt(x.currentValue)+'</td><td class="'+(x.pnl>=0?"positive":"negative")+'">'+(x.pnl>=0?"+":"")+fmt(x.pnl)+'</td><td class="'+(x.ret>=0?"positive":"negative")+'">'+(x.ret>=0?"+":"")+pct(x.ret)+'</td><td>'+pct(x.weight)+'</td><td class="'+(x.dayPnl>=0?"positive":"negative")+'">'+(x.dayPnl>=0?"+":"")+fmt(x.dayPnl)+'</td></tr>').join("")}
 }
 function openSectorHoldings(name){const filter=document.querySelector("#sectorFilter");if(!filter)return;filter.value=name;renderCards();document.querySelector("#holdings")?.scrollIntoView({behavior:"smooth",block:"start"});}
-document.querySelector("#sectorSummary")?.addEventListener("click",e=>{const card=e.target.closest("[data-sector]");if(card)openSectorHoldings(card.dataset.sector)});
-document.querySelector("#sectorTable")?.addEventListener("click",e=>{const row=e.target.closest("tr[data-sector]");if(row)openSectorHoldings(row.dataset.sector)});
-document.querySelector("#sectorTable")?.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("tr[data-sector]")){e.preventDefault();openSectorHoldings(e.target.dataset.sector)}});
-document.querySelectorAll("#sectorTableHead th[data-sort]").forEach(th=>{const sort=()=>{const key=th.dataset.sort;sectorSort={key,dir:sectorSort.key===key&&sectorSort.dir==="desc"?"asc":"desc"};document.querySelectorAll("#sectorTableHead th[data-sort]").forEach(h=>{h.classList.toggle("sorted",h===th);h.setAttribute("aria-sort",h===th?(sectorSort.dir==="asc"?"ascending":"descending"):"none")});renderSectorSummary()};th.addEventListener("click",sort);th.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();sort()}})});
+// Delegated handlers remain active when sector cards and rows are re-rendered.
+document.addEventListener("click",e=>{
+ const sortHeader=e.target.closest("#sectorTableHead th[data-sort]");
+ if(sortHeader){
+  const key=sortHeader.dataset.sort;
+  sectorSort={key,dir:sectorSort.key===key&&sectorSort.dir==="desc"?"asc":"desc"};
+  document.querySelectorAll("#sectorTableHead th[data-sort]").forEach(h=>{
+   h.classList.toggle("sorted",h===sortHeader);
+   h.setAttribute("aria-sort",h===sortHeader?(sectorSort.dir==="asc"?"ascending":"descending"):"none");
+   h.textContent=h.textContent.replace(/[↕↑↓]/g,"").trim()+(h===sortHeader?(sectorSort.dir==="asc"?" ↑":" ↓"):" ↕");
+  });
+  renderSectorSummary();
+  return;
+ }
+ const sectorTarget=e.target.closest("#sectorSummary [data-sector],#sectorTable tr[data-sector]");
+ if(sectorTarget)openSectorHoldings(sectorTarget.dataset.sector);
+});
+document.addEventListener("keydown",e=>{
+ const target=e.target.closest("#sectorTableHead th[data-sort],#sectorTable tr[data-sector]");
+ if(!target||(e.key!=="Enter"&&e.key!==" "))return;
+ e.preventDefault();
+ target.click();
+});
 let DATA;
 fetch('assets/data/holdings.json').then(r=>{if(!r.ok)throw Error('Unable to load holdings data');return r.json()}).then(d=>{DATA=d;render();refreshLivePrices();setInterval(refreshLivePrices,60000)}).catch(e=>{console.error('Dashboard initialization failed:',e);const main=document.querySelector('main');if(main)main.innerHTML='<div class="empty">Could not load dashboard: '+esc(e.message)+'</div>'});
 const fmtPrice=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',minimumFractionDigits:2,maximumFractionDigits:2}).format(Number(n)||0);
