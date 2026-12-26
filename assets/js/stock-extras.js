@@ -8,9 +8,32 @@
  const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  window.initStockExtras=function(h){
   const symbol=h.symbol, saved=read(), chartSymbol='NSE:'+symbol;
-  const chartUrl='https://www.tradingview.com/widgetembed/?symbol='+encodeURIComponent(chartSymbol)+'&interval=D&theme=light&style=1&locale=en&hide_top_toolbar=false&hide_legend=false&saveimage=0&toolbar_bg=%23f1f3f6&allow_symbol_change=true&calendar=0&studies=[]';
-  el('stockChartFrame').innerHTML='<iframe title="'+safe(symbol)+' interactive price chart" loading="lazy" src="'+chartUrl+'" allowfullscreen></iframe>';
-  el('chartExternalLink').href='https://www.tradingview.com/chart/?symbol='+encodeURIComponent(chartSymbol);
+  const chartUrl='https://www.tradingview.com/chart/?symbol='+encodeURIComponent(chartSymbol);
+  const chartHost=el('stockChartFrame');
+  // Use TradingView's supported Advanced Chart widget rather than the legacy
+  // widgetembed URL, which can render its shell but reject valid NSE symbols.
+  const widget=document.createElement('div');
+  widget.className='tradingview-widget-container';
+  widget.style.width='100%';
+  widget.style.height='100%';
+  const widgetMount=document.createElement('div');
+  widgetMount.className='tradingview-widget-container__widget';
+  widgetMount.style.width='100%';
+  widgetMount.style.height='100%';
+  const script=document.createElement('script');
+  script.type='text/javascript';
+  script.src='https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';
+  script.async=true;
+  script.textContent=JSON.stringify({
+   autosize:true,symbol:chartSymbol,interval:'D',timezone:'Asia/Kolkata',
+   theme:'light',style:'1',locale:'en',allow_symbol_change:true,
+   calendar:false,hide_side_toolbar:false,hide_top_toolbar:false,
+   withdateranges:true,save_image:false,details:false,hotlist:false,
+   support_host:'https://www.tradingview.com'
+  });
+  widget.append(widgetMount,script);
+  chartHost.replaceChildren(widget);
+  el('chartExternalLink').href=chartUrl;
   const fields=['decisionAction','targetAllocation','fairValue','buyBelow','exitConditions'];
   fields.forEach(id=>{if(saved[id]!==undefined)el(id).value=saved[id]});
   const updateDecision=()=>{
