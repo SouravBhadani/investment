@@ -229,3 +229,6 @@ body{color:#263653}
 .stock-quick-link span{font-size:13px;font-weight:850}
 .stock-quick-link small{font-size:10px;color:#647b9a!important}
 @media(max-width:480px){.stock-quick-links{display:grid;grid-template-columns:1fr 1fr}.stock-quick-link{justify-content:space-between;gap:6px;padding:11px}}
+
+/* Live market snapshot on stock detail pages */
+.market-snapshot-panel{margin:18px 0 22px}.market-snapshot-grid{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:11px}.market-snapshot-grid .metric{min-width:0;padding:14px;border-radius:14px;box-shadow:none;background:linear-gradient(145deg,#fff,#f7f9ff)}.market-snapshot-grid .metric small{font-size:10px}.market-snapshot-grid .metric strong{font-size:17px;overflow-wrap:anywhere}@media(max-width:600px){.market-snapshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
